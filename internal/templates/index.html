@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.PageName}}</title>
+</head>
+<body>
+    <div>
+        <h1>Page: {{.PageName}}</h1>
+
+        <div>
+            {{range .Items}}
+            <div>
+                <h2>Item: {{.ItemName}}</h2>
+            </div>
+            {{end}}
+        </div>
+
+        <hr>
+
+        <div>
+            <a href="/about">About us</a>
+        </div>
+
+        <script src="/static/script.js"></script>
+
+    </div>
+</body>
+</html>
